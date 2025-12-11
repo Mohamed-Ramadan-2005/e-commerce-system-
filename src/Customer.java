@@ -9,5 +9,4 @@ public class Customer {
     public void updateBalance(double amount) {
         this.balance -= amount;
     }
-
 }
